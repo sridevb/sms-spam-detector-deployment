@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv_verify/
+venv/
+env/
+.gradio/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
